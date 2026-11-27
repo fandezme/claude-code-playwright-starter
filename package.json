@@ -1,0 +1,13 @@
+{
+  "name": "claude-code-playwright-starter",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Spec, prompt and a deliberately buggy demo app: let an AI coding agent write Playwright tests, find the bugs and fix them.",
+  "scripts": {
+    "test": "playwright test",
+    "test:solution": "node scripts/test-solution.mjs",
+    "report": "playwright show-report"
+  },
+  "devDependencies": { "@playwright/test": "1.49.1" }
+}
